@@ -3,8 +3,7 @@
 import { useState } from "react";
 import {
   Activity, ArrowDownRight, ArrowRight, ArrowUpRight, Bell, BriefcaseBusiness,
-  CalendarClock, CheckCircle2, ChevronDown, CircleHelp, Clock3, Command,
-  CreditCard, FileText, Filter, Image as ImageIcon, LayoutDashboard, Menu,
+  CalendarClock, CheckCircle2, ChevronDown, CircleHelp, Clock3, CreditCard, FileText, Image as ImageIcon, LayoutDashboard, Menu,
   MoreHorizontal, Plus, Search, Settings2, ShieldCheck, Sparkles, Target,
   Users, UsersRound, X
 } from "lucide-react";
